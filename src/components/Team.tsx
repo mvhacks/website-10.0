@@ -18,11 +18,11 @@ const directors = [
 ];
 
 const tech = [
-    addPerson('Cinty Lin', '/TeamImages/MVHacks 9.0/Cinty Lin.jpg', 'Tech Director', 'mailto:cinty@mvhacks.io','Email'),
-    addPerson('Shankaran Srivatsa', '/TeamImages/MVHacks 9.0/Shankaran Srivatsa.jpeg', 'Member', 'mailto:shankaran@mvhacks.io','Email'),
-    addPerson('Kaitlyn Yoon', '/TeamImages/MVHacks 9.0/Kaitlyn Yoon.jpg', 'Member', 'mailto:kaitlyny@mvhacks.io','Email'),
-    addPerson('Olivia Nam', '/TeamImages/MVHacks 9.0/Olivia Nam.jpg', 'Member', 'mailto:olivian@mvhacks.io','Email'),
-    addPerson('Evelyn Yang', '/TeamImages/MVHacks 9.0/Evelyn Yang.jpg', 'Member', 'mailto:evelyny@mvhacks.io','Email'),
+    addPerson('Kaitlyn Yoon', '/TeamImages/MVHacks 10.0/Kaitlyn Yoon.jpg', 'Tech Director', 'mailto:kaitlyny@mvhacks.io','Email'),
+    addPerson('Tristan Eide', '/TeamImages/MVHacks 10.0/Tristan Eide.jpg', 'Member', 'mailto:tristan@mvhacks.io','Email'),
+    addPerson('Subani Parajuli', '/TeamImages/MVHacks 10.0/Subani Parajuli.jpg', 'Member', 'mailto:subani@mvhacks.io','Email'),
+    addPerson('Jeremy Yu', '/TeamImages/MVHacks 10.0/Jeremy Yu.jpg', 'Member', 'mailto:jeremyy@mvhacks.io','Email'),
+    addPerson('Olivia Nam', '/TeamImages/MVHacks 10.0/Olivia Nam.jpg', 'Member', 'mailto:olivian@mvhacks.io','Email'),
 ];
 
 const outreach = [
