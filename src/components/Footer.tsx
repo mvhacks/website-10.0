@@ -68,7 +68,7 @@ export default function Footer() {
 
         {/* Contact Us */}
         <Link
-          href="mailto:emily@mvhacks.io"
+          href="mailto:cinty@mvhacks.io"
           underline="none"
           sx={{
             display: "flex",

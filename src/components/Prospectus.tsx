@@ -44,10 +44,10 @@ export default function Prospectus() {
             Sponsorship Prospectus below and reach out to us at&nbsp;
             <a
               id="email"
-              href="mailto:emily@mvhacks.io"
+              href="mailto:cinty@mvhacks.io"
               style={{ color: "#b4c6e2" }}
             >
-              emily@mvhacks.io
+              cinty@mvhacks.io
             </a>
             .
           </p>
