@@ -93,7 +93,7 @@ export default function Faqs() {
             </Typography>
           </AccordionSummary>
           <AccordionDetails sx={{ color: "#B0DFFF" }}>
-            March 28 from 8:30 AM to 8:30 PM in Mountain View.
+            The specific date and time are to be determined. The event will take place in Mountain View.
           </AccordionDetails>
         </Accordion>
 
